@@ -1,0 +1,128 @@
+{
+  "clientId": "notents",
+  "profileName": "NoTents — 30-Minute Talks, 100+ Virtual & 20–30 In-Person Product Leadership (CH)",
+  "watchOuts": [
+    {
+      "tag": "30-Minute Structure · Moving From Haggling to Sustained Arc",
+      "title": "Organize a 30-Minute Talk Around Three Clear Chapters Instead of Point-by-Point Detail",
+      "detail": "Haggling thrives on sharp back-and-forth, quick trade-offs, and tactical leverage—whereas a 30-minute presentation needs a clear beginning, middle, and close. Group your material into three distinct chapters so listeners can track where the talk is going without getting lost in product specs."
+    },
+    {
+      "tag": "100+ Virtual Calls · Holding Attention Through a Screen",
+      "title": "Use Clear Signposts, Pauses, and Visual Framing When 100+ People Are Remote",
+      "detail": "In large virtual meetings, body language and small room cues disappear, so people tune out quickly if the talk sounds like a continuous list. Announce transitions clearly, pause after key takeaways, and keep each slide or segment focused on one main idea."
+    },
+    {
+      "tag": "20–30 In-Person Rooms · Reading the Room and Owning the Space",
+      "title": "Shift From Negotiator Mode to Host/Leader Mode in Medium In-Person Groups",
+      "detail": "With 20 to 30 people in the room in Switzerland or across finance teams, you don't need to win every micro-argument on the spot. Stand or sit with open posture, make eye contact across clusters in the room, and guide the group calmly through the agenda."
+    },
+    {
+      "tag": "Contributor to Product Lead · Framing Vision Over Mechanics",
+      "title": "Lead With Why the Product Direction Matters Before Diving Into Execution",
+      "detail": "As a former individual contributor, it is natural to start with how the mechanics work or where the edge cases sit. As a product team lead, frame the user/business problem, the strategic choice, and the expected impact first."
+    },
+    {
+      "tag": "English as a Second Language · Calm Pacing Across Accents and Contexts",
+      "title": "Keep Sentence Structure Clean and Unhurried Across International Finance Audiences",
+      "detail": "In multilingual environments like Switzerland and global finance, clarity beats speed or complex phrasing. Use short, direct sentences and pause briefly between sections so every listener catches your main points easily."
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "30-Minute Product Roadmap Talk: Setting a Clear Three-Part Arc",
+      "category": "30-Minute Structure · Product Leadership",
+      "prompt": "Outline and deliver a crisp 3-minute 'trailer' for a 30-minute finance product presentation—showing how you set the problem up front, walk through the core roadmap choices, and close on concrete next steps."
+    },
+    {
+      "title": "100+ Person Virtual Briefing: Keeping a Large Remote Audience Engaged",
+      "category": "100+ Virtual Meetings · Clarity & Pacing",
+      "prompt": "Deliver a 60-to-90-second segment of a large virtual meeting (100+ attendees) on a finance product update. Use explicit signposts, a deliberate pause before your main point, and plain language that holds remote listeners."
+    },
+    {
+      "title": "20–30 Person In-Person Room: Opening and Guiding a Live Group Session",
+      "category": "20–30 In-Person Rooms · Presence & Control",
+      "prompt": "Open an in-person meeting with 25 finance colleagues or stakeholders. Set the purpose of the session clearly, establish how questions will work, and project calm, grounded leadership."
+    },
+    {
+      "title": "From Haggler to Presenter: Turning Sharp Trade-Off Thinking Into a Group Pitch",
+      "category": "Contributor to Lead · Strategic Framing",
+      "prompt": "Take a tough trade-off you would normally handle one-on-one—like scope, timing, or resource allocation—and explain it persuasively to a wider group without turning it into a back-and-forth argument."
+    },
+    {
+      "title": "Cross-Border Perspective: Ten Years in Canada, Life in Switzerland, and Finance",
+      "category": "Personal Grounding · Natural Delivery",
+      "prompt": "Share a brief, natural reflection on how your time in Canada and living in Switzerland shape how you communicate and lead a product team in finance today."
+    }
+  ],
+  "beachcombing": {
+    "tier1": [
+      "Meeting room",
+      "Slide clicker",
+      "Train timetable",
+      "Product spec"
+    ],
+    "tier2": [
+      "Webinar lobby",
+      "Roadmap board",
+      "Swiss rail",
+      "Stakeholder deck"
+    ],
+    "tier3": [
+      "Structure",
+      "Presence",
+      "Clarity",
+      "Alignment"
+    ]
+  },
+  "customCards": [
+    {
+      "id": "notents-01",
+      "category": "custom",
+      "term": "30-Minute Chapter Signpost: Tell the room the structure before diving into details.",
+      "definition": "\"Over the next thirty minutes, I'll cover three things: where our product stands today, the biggest priorities ahead, and what changes for teams next quarter.\"",
+      "example": "Gives a 30-minute talk a clear spine so listeners never feel lost in the middle.",
+      "note": "30-Minute Structure: A clear three-part map keeps long talks focused and easy to follow."
+    },
+    {
+      "id": "notents-02",
+      "category": "custom",
+      "term": "100+ Virtual Transition Cue: Re-anchor remote listeners when shifting topics.",
+      "definition": "\"That wraps up the background—now let's look at the one decision that matters most for rollout.\"",
+      "example": "Explicit verbal signposts recover attention on large calls where visual cues are limited.",
+      "note": "100+ Virtual Meetings: Clear transitions prevent drift when many people are on screen."
+    },
+    {
+      "id": "notents-03",
+      "category": "custom",
+      "term": "20–30 Person Room Opener: Establish calm authority and set expectations for the room.",
+      "definition": "\"Thanks everyone for being here in person. Today's goal is simple: get aligned on priorities and surface any blind spots before we lock execution.\"",
+      "example": "Sets a purposeful tone for a mid-sized in-person group without sounding stiff.",
+      "note": "20–30 In-Person Rooms: Clear framing helps you lead the room rather than react to it."
+    },
+    {
+      "id": "notents-04",
+      "category": "custom",
+      "term": "Contributor-to-Lead Shift: Move from explaining how it works to why it matters.",
+      "definition": "Instead of starting with system steps, say: \"The core problem we're solving isn't speed alone—it's giving teams reliable visibility before numbers shift.\"",
+      "example": "Elevates product leadership communication above pure technical or operational detail.",
+      "note": "Product Leadership: Lead with value and direction before walking through mechanics."
+    },
+    {
+      "id": "notents-05",
+      "category": "custom",
+      "term": "Beachcombing Drill ('Swiss Rail' / 'Structure'): Use punctuality and clean sequence as a pacing cue.",
+      "definition": "\"A good 30-minute presentation runs like a clean timetable—every stop has a purpose, and you don't linger at one station so long you miss the final arrival.\"",
+      "example": "Pairs a concrete local trigger with time management across a longer talk.",
+      "note": "Beachcombing & Pacing: Familiar cues help you pace multi-part presentations naturally."
+    },
+    {
+      "id": "notents-06",
+      "category": "custom",
+      "term": "Closing a 30-Minute Talk: End with a sharp takeaway and concrete next step.",
+      "definition": "\"To pull this together: we're focusing on [priority], resolving [open question] by [date], and sharing the updated plan with all leads.\"",
+      "example": "Finishes a long presentation cleanly instead of letting energy fade out.",
+      "note": "Presentation Close: A crisp summary locks in alignment after a longer briefing."
+    }
+  ]
+}
