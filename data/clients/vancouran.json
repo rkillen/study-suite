@@ -1,128 +1,128 @@
 {
-  "clientId": "culinary",
-  "profileName": "Culinary — High-Clarity Tech Sales Presentations, Pre-Outlining & Resonance (Native · NJ)",
+  "clientId": "vancouran",
+  "profileName": "Vancouran — Storytelling, C1 Precision & Pronunciation in BC (C1)",
   "watchOuts": [
     {
-      "tag": "Pre-Outlining · Before You Open Your Mouth",
-      "title": "State the Core Takeaway and Why It Matters Before Framing Context",
-      "detail": "Daily tech-sales presenters often burn the first 45 seconds setting up background or walking through slide mechanics before stating the point. Pre-outline three beats first: (1) the one shift or outcome that matters, (2) why it matters to their team right now, and (3) what you are going to show."
+      "tag": "Storytelling · Moving From Technical Detail to Human Arc",
+      "title": "Lead With the Human Stakes Before Printing Specs or Shop Mechanics",
+      "detail": "At C1, your grammar and vocabulary already carry complexity—so the main storytelling trap is over-indexing on substrates, bleeds, resolutions, or timelines before showing why the project mattered. Open with who needed it, what was at stake, and the turning point."
     },
     {
-      "tag": "Resonance Over 'Okay' · Checking for Buyer Traction",
-      "title": "Trade Polish for Sharp Contrast That Proves Your Message Landed",
-      "detail": "Sounding smooth or articulate is not the same as resonating. Buyers remember clear before-and-after contrasts—what breaks today versus what changes for them—followed by a direct check for understanding rather than a generic 'Does that make sense?'"
+      "tag": "Persian L1 Pronunciation · /w/ vs /v/, Dental Fricatives, and Stress",
+      "title": "Sharpen /w/ vs /v/, Interdental 'th', and Multi-Syllable Stress",
+      "detail": "Persian speakers often merge /w/ and /v/ or substitute /z/ or /s/ for 'th' under faster speech. Keep 'w' rounded without lip-teeth contact ('wide', 'print', 'work'), touch upper teeth lightly to lower lip for /v/ ('vinyl', 'oversized', 'deliver'), and land crisp stress on multi-syllable nouns and verbs."
     },
     {
-      "tag": "Clarity Under Repetition · Daily Presentation Fatigue",
-      "title": "Reset Energy and Trim Filler When Pitching the Same Story Every Day",
-      "detail": "When you present every day in New Jersey tech sales, repetition can flatten emphasis or introduce autopilot phrasing. Keep sentences short, land key verbs cleanly, and pause deliberately at transitions so each pitch feels intentional rather than rehearsed."
+      "tag": "C1 Vocabulary · Trading Broad Phrases for Exact, Vivid Words",
+      "title": "Swap High-Frequency C1 Generalizations for Crisp, Situational Precision",
+      "detail": "Instead of leaning on broad words like 'huge', 'issue', 'handle', or 'tired', select words that fit the exact texture of small-business ownership in BC and early fatherhood—such as 'oversized', 'turnaround', 'running on fumes', or 'calibrated'."
     },
     {
-      "tag": "Beachcombing · Everyday Triggers for Fresh Framing",
-      "title": "Pull Concrete Images From NJ Life, Tech Workflows, and Soccer Instead of Abstract Jargon",
-      "detail": "Use Beachcombing items as mental anchors when explaining complex product value. A familiar image from a weekend soccer match or a crowded NJ highway cuts through abstract SaaS talk faster than adding more buzzwords."
+      "tag": "New-Dad Bandwidth · Short, Punchy Narrative Beats",
+      "title": "Keep Stories Tight and Emotionally Grounded When Running on Low Sleep",
+      "detail": "New parenthood compresses time and energy. Rather than telling long, winding recaps, practice crisp two-to-three-beat stories that land a clear image or feeling quickly without losing nuance."
     },
     {
-      "tag": "Audience Alignment · Matching Signal to the Room",
-      "title": "Cut Side Threads That Don't Move the Buyer's Decision Forward",
-      "detail": "Every extra caveat or tangent dilutes clarity. Before answering a question or moving to the next point, pre-outline the exact answer in one line so buyers hear signal instead of noise."
+      "tag": "BC Local & Shop Context · Natural Cross-Cultural Cadence",
+      "title": "Blend Calm Shop-Floor Authority With Warm, Conversational Pacing",
+      "detail": "Whether talking to a local Vancouver/BC client or sharing a fatherhood moment, vary pace and pitch so your C1 command sounds relaxed and human rather than overly formal or rushed."
     }
   ],
   "scenarios": [
     {
-      "title": "The 45-Second Pre-Outline: Opening a Daily Tech Sales Presentation",
-      "category": "Pre-Outlining · Sales Clarity",
-      "prompt": "Open a daily tech-sales presentation with a crisp 3-part pre-outline before diving into details. State the core point up front, why it matters to the prospect's current priorities, and the exact roadmap of what you will cover next."
+      "title": "Print-Shop Story: The Rush Large-Format Job That Saved a Client's Launch",
+      "category": "Storytelling · Small Business Leadership",
+      "prompt": "Tell the story of a high-stakes large-format printing job in British Columbia where tight deadlines, sizing or material choices, and client pressure came together. Structure it as a clear arc—setup, complication, decisive call, and outcome—without getting bogged down in technical jargon."
     },
     {
-      "title": "Resonance Check: Sharpening a Pitch That Feels 'Fine' Into One That Lands",
-      "category": "Resonance & Impact · Buyer Alignment",
-      "prompt": "Deliver a concise 60-second pitch on how your tech solution solves a recurring buyer problem—focusing on sharp before-and-after clarity and ending with a specific resonance check that invites the buyer's real reaction."
+      "title": "New Dad Reflection: How Becoming a Father Shifts What Matters at Work",
+      "category": "Storytelling & Vocabulary · Fatherhood",
+      "prompt": "Share a personal story from your first months as a new dad—a quiet moment, a sleep-deprived morning, or an unexpected realization—and show how it changed your perspective as a small-business owner."
     },
     {
-      "title": "Live Objection Pivot: Pre-Outlining a Clear Answer Without Rambling",
-      "category": "Clarity Under Pressure · Executive Q&A",
-      "prompt": "A prospect raises a skeptical question mid-presentation about implementation risk or value. Give a 2-sentence pre-outline of how you're going to answer, deliver the direct point first, and close cleanly without over-explaining."
+      "title": "Client Consultation: Guiding a First-Time Buyer Through an Oversized Project",
+      "category": "C1 Vocabulary · Consultative Storytelling",
+      "prompt": "A local business owner wants massive signage or display graphics but has never ordered large-format print before. Walk them through what to expect using vivid, clear C1 vocabulary and a reassuring story from a past project."
     },
     {
-      "title": "Beachcombing Translation: Turning a Concrete Trigger Into a Sales Point",
-      "category": "Beachcombing · Everyday Metaphor",
-      "prompt": "Pick a Beachcombing item from soccer or daily life and use it to explain a high-level tech sales concept—such as timing, alignment, friction, or momentum—in plain, vivid language."
+      "title": "Pronunciation & Cadence Drill: Pitching Craft, Scale, and Reliability",
+      "category": "Pronunciation · Clarity & Stress",
+      "prompt": "Deliver a 60-second spoken summary of what makes your shop distinct in BC—focusing on clean /w/ and /v/ distinction, clear 'th' sounds, and natural word stress on key nouns and verbs."
     },
     {
-      "title": "Pocket Story - Outside Work: Lifelong League Soccer and Reading the Field",
-      "category": "Personal Grounding · Natural Delivery",
-      "prompt": "Tell a short story about playing in adult or competitive soccer leagues across the years—what keeps you playing, how reading space changes as you get older, and how that mindset shows up when you step into a room to present."
+      "title": "Between-Worlds Narrative: Iranian Roots, BC Life, and Building Something of Your Own",
+      "category": "Storytelling & Lexicon · Identity & Grit",
+      "prompt": "Tell a short story connecting your background from Iran to building your life and business in British Columbia—highlighting one habit or mindset that carries across both worlds."
     }
   ],
   "beachcombing": {
     "tier1": [
-      "Touchline",
-      "Parkway exit",
-      "Cleat bag",
-      "Screen share"
+      "Plotter roll",
+      "Baby carrier",
+      "Rain jacket",
+      "Color swatch"
     ],
     "tier2": [
-      "Through ball",
-      "Pressing trigger",
-      "Turnpike toll",
-      "Deck slide"
+      "Ferry dock",
+      "Crib mobile",
+      "Vinyl banner",
+      "Espresso shot"
     ],
     "tier3": [
-      "Alignment",
-      "Momentum",
-      "Signal",
-      "Clarity"
+      "Craft",
+      "Bandwidth",
+      "Scale",
+      "Presence"
     ]
   },
   "customCards": [
     {
-      "id": "culinary-01",
+      "id": "vancouran-01",
       "category": "custom",
-      "term": "Pre-Outlining Opener: Replace 'Before I share my screen, let me give you a little background on how we got here...' with a 3-beat roadmap.",
-      "definition": "\"Here's the bottom line in three parts: the bottleneck your team is hitting right now, how we remove it without slowing rollout, and what that looks like in practice.\"",
-      "example": "Giving the structure first lets the buyer track every point effortlessly from the opening seconds.",
-      "note": "Pre-Outlining: Structure up front turns a routine sales intro into a focused briefing."
+      "term": "C1 Vocabulary Upgrade (Business Scale & Turnaround): Upgrade 'We do very big prints fast when customers have an urgent problem.'",
+      "definition": "\"We turn around oversized graphics on tight deadlines when a launch or event can't afford delays.\"",
+      "example": "'Turn around', 'oversized', and 'on tight deadlines' sound natural and sharp for a shop owner.",
+      "note": "C1 Vocabulary: Crisp, idiomatic shop-and-business phrasing elevates everyday explanations."
     },
     {
-      "id": "culinary-02",
+      "id": "vancouran-02",
       "category": "custom",
-      "term": "Resonance Upgrade: Replace 'Does that make sense?' or 'So yeah, that's basically how it works' with a direct resonance check.",
-      "definition": "\"Where does that match what you're seeing on your team today, and where does it feel off?\"",
-      "example": "Asking a specific, low-friction question surfaces real resonance instead of polite agreement.",
-      "note": "Resonance & Clarity: Test whether the message connected rather than settling for 'okay'."
+      "term": "C1 Vocabulary Upgrade (New-Dad Fatigue & Shift): Upgrade 'With a new baby I am very tired and have less time for everything.'",
+      "definition": "\"With a newborn at home, I'm running on thinner sleep and guarding my bandwidth much more closely.\"",
+      "example": "'Running on thinner sleep' and 'guarding my bandwidth' convey reality with C1 nuance.",
+      "note": "C1 Vocabulary & Storycraft: Grounded, expressive phrases make personal stories memorable."
     },
     {
-      "id": "culinary-03",
+      "id": "vancouran-03",
       "category": "custom",
-      "term": "Beachcombing Drill ('Through Ball' / 'Touchline'): Connect a soccer trigger to a daily sales presentation point.",
-      "definition": "\"A great pass isn't about kicking it hard—it's hitting the lane your teammate is already running into. In a pitch, the goal is matching the buyer's existing priority, not forcing a new one.\"",
-      "example": "Use everyday soccer mechanics as fast mental models instead of reaching for dense corporate jargon.",
-      "note": "Beachcombing: Familiar triggers keep explanations concrete and memorable."
+      "term": "Pronunciation Drill (/w/ vs /v/ Contrast): Read aloud clearly: 'We deliver wide-format work across the valley every week.'",
+      "definition": "Round lips only (no teeth-to-lip touch) for 'We / wide / work / week' (/w/); touch upper teeth gently to lower lip for 'deliver / valley / every' (/v/).",
+      "example": "Practicing /w/ and /v/ in the same sentence locks in contrast under normal speaking speed.",
+      "note": "Pronunciation: Clean /w/ vs /v/ separation prevents subtle meaning slips in fast talk."
     },
     {
-      "id": "culinary-04",
+      "id": "vancouran-04",
       "category": "custom",
-      "term": "Clarity Trim: Cut throat-clearing phrases and land the main claim in one clean sentence.",
-      "definition": "\"Instead of 'I just kind of wanted to highlight that sometimes teams lose time here,' say: 'Teams lose hours every week hand-stitching this data together.'\"",
-      "example": "Dropping hedges ('just', 'kind of', 'sometimes') makes strong points sound unmistakable.",
-      "note": "Presentation Clarity: Crisp, direct statements carry authority without sounding aggressive."
+      "term": "Pronunciation Drill (Interdental 'th' & Word Stress): Speak with clear 'th' and natural stress: 'The **thing** that **matters** **most** is **trust**.'",
+      "definition": "Place tongue tip lightly between or just behind front teeth for 'The / thing / that'—avoiding 'z' or 's'—and stress the bolded content words.",
+      "example": "Letting unstressed function words stay light gives English its natural rhythmic lift.",
+      "note": "Pronunciation & Cadence: Clear 'th' articulation and stress contrast improve instant listener ease."
     },
     {
-      "id": "culinary-05",
+      "id": "vancouran-05",
       "category": "custom",
-      "term": "Pre-Outlining a Complex Answer: Frame your answer before giving the details.",
-      "definition": "\"Short answer: yes, with two conditions—timeline and owner access. Let's take the timeline first.\"",
-      "example": "Naming the structure of your answer first prevents long, winding replies on calls.",
-      "note": "Pre-Outlining: Buyers stay locked in when they know how many parts an answer has."
+      "term": "Storytelling Arc (Scene → Stakes → Shift): Turn a dry shop update into a mini-story.",
+      "definition": "\"At 7:00 a.m. the banner came off the press with two hours to spare—right before a store opening that had been delayed twice. Seeing it go up cleanly made the whole sprint worth it.\"",
+      "example": "A specific time, a ticking clock, and a concrete payoff turn routine work into a story.",
+      "note": "Storytelling: Anchoring in a single moment pulls listeners into the room with you."
     },
     {
-      "id": "culinary-06",
+      "id": "vancouran-06",
       "category": "custom",
-      "term": "Beachcombing Drill ('Parkway Exit' / 'Momentum'): Use a New Jersey everyday image to explain friction vs. flow.",
-      "definition": "\"You can have a fast car and still lose twenty minutes sitting at the wrong exit ramp. Good sales clarity removes the wrong turns before the buyer gets frustrated.\"",
-      "example": "Grounded, local-feeling imagery makes abstract workflow friction immediately felt.",
-      "note": "Beachcombing & Resonance: Concrete friction points help buyers see the cost of staying put."
+      "term": "BC & Fatherhood Bridge: Connect a calm BC moment to steady leadership.",
+      "definition": "\"Whether you're out on a misty morning walk with a stroller or calibrating a press before a big run, patience and attention to detail pay off.\"",
+      "example": "Linking personal life and work through one shared quality creates cohesion in longer answers.",
+      "note": "Storytelling & Lexicon: One unifying thread ties scattered observations into a clear point."
     }
   ]
 }
